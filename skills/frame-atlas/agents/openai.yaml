@@ -1,0 +1,4 @@
+interface:
+  display_name: "画风志 · 画风选择"
+  short_description: "从 32 种画风里按题材选风格，写出能直接复制的中文生图提示词"
+  default_prompt: "用 $frame-atlas 给“一头鲸跃出海面”写孔版撞色和剪纸拼贴两版提示词。"
